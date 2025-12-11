@@ -88,14 +88,14 @@ def ClearRobotError(dashboard: DobotApiDashboard):
                             continue
                         for item in dataController:
                             if i == item["id"]:
-                                print("Alarma de máquina: ID error controlador", i, item["zh_CN"]["description"])
+                                print("Alarma de máquina: ID error controlador", i, item["es"]["description"])
                                 alarmState = True
                                 break
                         if alarmState:
                             continue
                         for item in dataServo:
                             if i == item["id"]:
-                                print("Alarma de máquina: ID error servo", i, item["zh_CN"]["description"])
+                                print("Alarma de máquina: ID error servo", i, item["es"]["description"])
                                 break
 
                     choose = input("Ingrese 1 para limpiar el error y continuar: ")
