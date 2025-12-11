@@ -1,0 +1,1925 @@
+[
+    {
+        "id": 0,
+        "level": 0,
+        "en": {
+            "description": "No error",
+            "cause": "",
+            "solution": ""
+        },
+        "zh_CN": {
+            "description": "无错误",
+            "cause": "",
+            "solution": ""
+        },
+        "jp": {
+            "description": "エラーなし",
+            "cause": "",
+            "solution": ""
+        },
+        "es": {
+            "description": "Sin error",
+            "cause": "",
+            "solution": ""
+        }
+    },
+    {
+        "id": 25376,
+        "level": 0,
+        "en": {
+            "description": "Abnormalities in internal servo parameters",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "伺服内部参数出现异常",
+            "cause": "1.控制电源电压瞬时下降 2.参数存储过程中瞬时掉电 3.一定时间内参数的写入次数超过了最大值 4.更新了软件 5.伺服驱动器故障",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "サーボ内部パラメータ異常",
+            "cause": "1.制御電源電圧の瞬時低下 2.パラメータ保存中の電源遮断 3.一定時間内のパラメータ書き込み回数が上限を超過 4.ソフトウェア更新 5.サーボドライブの故障",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Anomalías en los parámetros internos del servo",
+            "cause": "1. Caída momentánea del voltaje de la fuente de control 2. Corte de energía durante el guardado de parámetros 3. Número de escrituras excedido 4. Actualización de software 5. Fallo del driver del servo",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 21120,
+        "level": 0,
+        "en": {
+            "description": "Programmable logic configuration faults",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "可编程逻辑配置故障",
+            "cause": "1.FPGA和MCU软件版本不匹配 2.FPGA故障",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "プログラマブルロジック構成エラー",
+            "cause": "1.FPGAとMCUのソフトウェアバージョンの不一致 2.FPGAの故障",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallos de configuración de lógica programable",
+            "cause": "1. Las versiones de software de FPGA y MCU no coinciden 2. Fallo de FPGA",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29953,
+        "level": 0,
+        "en": {
+            "description": "FPGA software version too low",
+            "cause": "",
+            "solution": "Please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "FPGA软件版本过低",
+            "cause": "",
+            "solution": "请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "FPGAソフトウェアバージョンが古すぎます",
+            "cause": "",
+            "solution": "技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Versión de software FPGA demasiado baja",
+            "cause": "",
+            "solution": "Por favor contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29954,
+        "level": 0,
+        "en": {
+            "description": "Programmable logic interrupt fault",
+            "cause": "",
+            "solution": "If connecting the power for many times, the alarm is still reported, please replace the drive"
+        },
+        "zh_CN": {
+            "description": "可编程逻辑中断故障",
+            "cause": "1.FPGA故障 2.FPGA与MCU通信握手异常 3.驱动器内部运算超时",
+            "solution": "多次接通电源后仍报故障，更换驱动器"
+        },
+        "jp": {
+            "description": "プログラマブルロジック割り込み障害",
+            "cause": "1.FPGAの故障 2.FPGAとMCU間の通信ハンドシェイク異常 3.ドライブ内部演算のタイムアウト",
+            "solution": "電源を再投入してもアラームが続く場合は、ドライブを交換してください。"
+        },
+        "es": {
+            "description": "Fallo de interrupción de lógica programable",
+            "cause": "1. Fallo de FPGA 2. Anomalía en comunicación FPGA/MCU 3. Tiempo de espera de cálculo interno del driver",
+            "solution": "Si el error persiste tras reiniciar, reemplace el driver"
+        }
+    },
+    {
+        "id": 25377,
+        "level": 0,
+        "en": {
+            "description": "Internal program exceptions",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "内部程序异常",
+            "cause": "1.EEPROM故障 2.伺服驱动器故障",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "内部プログラム例外",
+            "cause": "1.EEPROMの故障 2.サーボドライブの故障",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Excepciones del programa interno",
+            "cause": "1. Fallo de EEPROM 2. Fallo del driver del servo",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 21808,
+        "level": 0,
+        "en": {
+            "description": "Parameter storage failure",
+            "cause": "",
+            "solution": "Reset the parameter and power on again, or please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "参数存储故障",
+            "cause": "1.参数写入出现异常 2.参数读取出现异常",
+            "solution": "更改参数后，重新上电，或联系技术支持工程师"
+        },
+        "jp": {
+            "description": "パラメータ保存失敗",
+            "cause": "1.パラメータ書き込み異常 2.パラメータ読み取り異常",
+            "solution": "パラメータを変更した後、電源を再投入してください。または技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de almacenamiento de parámetros",
+            "cause": "1. Anomalía en escritura de parámetros 2. Anomalía en lectura de parámetros",
+            "solution": "Reinicie tras cambiar parámetros o contacte a soporte técnico"
+        }
+    },
+    {
+        "id": 28962,
+        "level": 0,
+        "en": {
+            "description": "Product matching faults",
+            "cause": "",
+            "solution": "1. Check whether the motor parameter matches the motor model in nameplate; 2.Check whether the motor and driver match, otherwise, select the right motor and driver"
+        },
+        "zh_CN": {
+            "description": "产品匹配故障",
+            "cause": "1.产品编号（电机或者驱动器）不存在 2.电机与驱动器功率等级不匹配",
+            "solution": "1.查看电机铭牌与电机品牌参数设置是否匹配 2.确认选择的电机与驱动器是否配套，否则调配匹配的电机与驱动器"
+        },
+        "jp": {
+            "description": "製品マッチング障害",
+            "cause": "1.製品番号（モータまたはドライブ）が存在しない 2.モータとドライブの出力クラスが不一致",
+            "solution": "1.モータ銘板とパラメータ設定が一致しているか確認してください。 2.モータとドライブの適合を確認してください。"
+        },
+        "es": {
+            "description": "Fallos de coincidencia de producto",
+            "cause": "1. ID de producto inexistente 2. Potencia de motor y driver no coinciden",
+            "solution": "1. Verifique placa del motor y parámetros 2. Asegúrese de que motor y driver sean compatibles"
+        }
+    },
+    {
+        "id": 21574,
+        "level": 0,
+        "en": {
+            "description": "Invalid servo ON command fault",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "伺服ON指令无效故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "無効なサーボONコマンド",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de comando Servo ON inválido",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 28964,
+        "level": 0,
+        "en": {
+            "description": "Absolute position mode product matching fault",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "绝对位置模式产品匹配故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "絶対位置モード製品マッチング障害",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de coincidencia de producto en modo posición absoluta",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 25378,
+        "level": 0,
+        "en": {
+            "description": "Repeated assignment of DI functions",
+            "cause": "",
+            "solution": "1. Check whether  the same function is assigned to different DI's; 2. Confirm whether the corresponding MCU supports the assigned functionality"
+        },
+        "zh_CN": {
+            "description": "DI功能重复分配",
+            "cause": "1.DI功能分配时，同一功能重复分配多个DI端子 2.DI功能编号超出DI功能个数 3.DI功能不支持",
+            "solution": "1.检查DI组参数，是否有同一个功能分配在不同的DI上 2.确认对应MCU版本是否支持这些分配的功能"
+        },
+        "jp": {
+            "description": "DI機能の重複割り当て",
+            "cause": "1.同一機能が複数のDI端子に重複して割り当てられている 2.DI機能番号が上限を超えている 3.DI機能が未サポート",
+            "solution": "1.DIパラメータを確認し重複を解消してください。 2.MCUバージョンが機能をサポートしているか確認してください。"
+        },
+        "es": {
+            "description": "Asignación repetida de funciones DI",
+            "cause": "1. Misma función asignada a múltiples terminales DI 2. Número de función excede límite 3. Función no soportada",
+            "solution": "1. Verifique parámetros DI para duplicados 2. Confirme soporte de función en MCU"
+        }
+    },
+    {
+        "id": 25379,
+        "level": 0,
+        "en": {
+            "description": "DO function allocation overrun",
+            "cause": "",
+            "solution": "Check whether the motor and circuit are working properly, or contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "DO功能分配超限",
+            "cause": "1.控制器异常 2.通讯线缆接触不良或者断开 3.通讯线缆未接地或者接地不良",
+            "solution": "检测电机和线路是否正常，或联系技术支持工程师"
+        },
+        "jp": {
+            "description": "DO機能割り当て超過",
+            "cause": "1.コントローラ異常 2.通信ケーブルの接触不良・断線 3.接地不良",
+            "solution": "モータと配線を確認するか、技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Desbordamiento de asignación de función DO",
+            "cause": "1. Anomalía del controlador 2. Mal contacto o desconexión de cable 3. Mala conexión a tierra",
+            "solution": "Verifique motor y cableado, o contacte a soporte técnico"
+        }
+    },
+    {
+        "id": 29488,
+        "level": 0,
+        "en": {
+            "description": "Data in the motor encoder ROM is incorrectly checked or parameters are not stored",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电机编码器ROM中数据校验错误或未存入参数",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "jp": {
+            "description": "モータエンコーダROMデータのチェックサムエラーまたはパラメータ未保存",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error de verificación de datos en ROM del encoder o parámetros no guardados",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 8752,
+        "level": 0,
+        "en": {
+            "description": "Hardware overcurrent",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "硬件过流",
+            "cause": "1.输入指令与接通伺服同步或输入指令过快 2.制动电阻过小或短路 3.电机线缆接触不良4.电机线缆接地 5.电机UVW线缆短路 6.电机烧坏 7.增益设置不合理，电机振荡 8.编码器接线错误、老化腐蚀，编码器插头松动 9.驱动器故障",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "ハードウェア過電流",
+            "cause": "1.入力指令過多 2.制動抵抗短絡 3.ケーブル接触不良 4.地絡 5.UVW短絡 6.モータ焼損 7.ゲイン不適切による発振 8.エンコーダ異常 9.ドライブ故障",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Sobrecorriente de hardware",
+            "cause": "1. Comandos excesivos 2. Resistencia de frenado en corto 3. Mal contacto de cables 4. Puesta a tierra de motor 5. Corto en UVW 6. Motor quemado 7. Oscilación por ganancia 8. Fallo encoder 9. Fallo driver",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 8977,
+        "level": 0,
+        "en": {
+            "description": "DQ axis current overflow fault",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "DQ轴电流溢出故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "DQ軸電流オーバーフロー",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de desbordamiento de corriente del eje DQ",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 65288,
+        "level": 0,
+        "en": {
+            "description": "FPGA system sampling operation timeout",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "FPGA系统采样运算超时",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "FPGAシステムサンプリング演算タイムアウト",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Tiempo de espera de operación de muestreo del sistema FPGA",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 9024,
+        "level": 0,
+        "en": {
+            "description": "Output shorted to ground",
+            "cause": "",
+            "solution": "Please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "输出对地短路",
+            "cause": "1.驱动器动力线缆（U V W）对地发生短路 2.电机对地短路 3.驱动器故障",
+            "solution": "请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "出力の地絡（ショート）",
+            "cause": "1.ドライブ動力ケーブル（U V W）の地絡 2.モータの地絡 3.ドライブの故障",
+            "solution": "技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Salida en cortocircuito a tierra",
+            "cause": "1. Cortocircuito a tierra en cable de potencia (U V W) 2. Cortocircuito motor a tierra 3. Fallo del driver",
+            "solution": "Por favor contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 13184,
+        "level": 0,
+        "en": {
+            "description": "UVW phase sequence error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "UVW相序错误",
+            "cause": "电机U V W与驱动器的U V W相序不对应",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "UVW相順序エラー",
+            "cause": "モータとドライブのU V W相順が不一致",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error de secuencia de fase UVW",
+            "cause": "La secuencia U V W del motor y el driver no coinciden",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 33922,
+        "level": 0,
+        "en": {
+            "description": "Flying Cars",
+            "cause": "",
+            "solution": "Please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "飞车",
+            "cause": "1.U V W相序接线错误 2.上电时，干扰信号导致电机转子初始相位检测错误 3.编码器型号错误或接线错误 4.编码器接线松动 5.负载过大",
+            "solution": "请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "暴走 (Runaway)",
+            "cause": "1.UVW配線ミス 2.ノイズによる初期位相検出ミス 3.エンコーダ異常 4.配線緩み 5.過負荷",
+            "solution": "技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Embalamiento (Runaway)",
+            "cause": "1. Error cableado UVW 2. Error fase inicial por ruido 3. Error encoder 4. Cable suelto 5. Carga excesiva",
+            "solution": "Por favor contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 12816,
+        "level": 0,
+        "en": {
+            "description": "Electrical over-voltage in the main circuit",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "主回路电过压",
+            "cause": "1.输入电压等级错误 2.制动电阻失效 3.制动电阻过大，吸收能量速度过慢",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "主回路過電圧",
+            "cause": "1.入力電圧間違い 2.制動抵抗故障 3.制動抵抗過大",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Sobretensión eléctrica en el circuito principal",
+            "cause": "1. Nivel de voltaje incorrecto 2. Fallo resistencia frenado 3. Resistencia frenado demasiado grande",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 12832,
+        "level": 0,
+        "en": {
+            "description": "Main circuit voltage undervoltage",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "主回路电压欠压",
+            "cause": "1.输入电源电压不稳或者掉电 2.急加速过程中电压下降明显 3.伺服驱动器故障",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "主回路電圧不足（低電圧）",
+            "cause": "1.電源不安定・遮断 2.急加速時の電圧降下 3.ドライブ故障",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Subtensión del circuito principal",
+            "cause": "1. Voltaje inestable o corte 2. Caída de voltaje en aceleración 3. Fallo del driver",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 12592,
+        "level": 0,
+        "en": {
+            "description": "Main circuit electrical shortage",
+            "cause": "",
+            "solution": "Check the cable connection of power, otherwise, replace the driver"
+        },
+        "zh_CN": {
+            "description": "主回路电缺相",
+            "cause": "1.输入电源 R S T缺失2相 2.驱动器损坏",
+            "solution": "1.确认输入电源接线是否正常 2.更换驱动器"
+        },
+        "jp": {
+            "description": "主回路欠相",
+            "cause": "1.入力電源RSTの欠相 2.ドライブ破損",
+            "solution": "1.入力電源配線を確認してください 2.ドライブを交換してください"
+        },
+        "es": {
+            "description": "Falta de fase en circuito principal",
+            "cause": "1. Falta de fase en R S T 2. Driver dañado",
+            "solution": "1. Verifique cableado de energía 2. Reemplace el driver"
+        }
+    },
+    {
+        "id": 12576,
+        "level": 0,
+        "en": {
+            "description": "Control of electrical undervoltage",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "控制电欠压",
+            "cause": "1.控制电电源不稳定或者掉电 2.控制电线缆接触不良",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "制御電源電圧不足",
+            "cause": "1.制御電源不安定 2.ケーブル接触不良",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Subtensión eléctrica de control",
+            "cause": "1. Fuente de control inestable 2. Mal contacto del cable",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 33920,
+        "level": 0,
+        "en": {
+            "description": "Overspeed",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电机超速",
+            "cause": "1.U V W相序接线错误 2.过速度故障判定阈值设置过小 3.电机速度超调 4.驱动器损坏",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "モータ速度超過（オーバースピード）",
+            "cause": "1.UVW配線ミス 2.閾値設定過小 3.オーバーシュート 4.ドライブ破損",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Exceso de velocidad (Overspeed)",
+            "cause": "1. Error cableado UVW 2. Umbral muy bajo 3. Sobreimpulso de velocidad 4. Driver dañado",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 65296,
+        "level": 0,
+        "en": {
+            "description": "Pulse output overspeed",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "脉冲输出过速",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "パルス出力速度超過",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Exceso de velocidad de salida de pulsos",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 65282,
+        "level": 0,
+        "en": {
+            "description": "Failure to identify angles",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "角度辨识失败",
+            "cause": "电机编码器校零失败",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "角度識別失敗",
+            "cause": "モータエンコーダのゼロ点校正失敗",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo en la identificación de ángulos",
+            "cause": "Fallo en calibración cero del encoder",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 9040,
+        "level": 0,
+        "en": {
+            "description": "Drive overload",
+            "cause": "",
+            "solution": "Replace the driver"
+        },
+        "zh_CN": {
+            "description": "驱动器过载",
+            "cause": "电机与驱动器功率不匹配",
+            "solution": "更换功率匹配的驱动器"
+        },
+        "jp": {
+            "description": "ドライブ過負荷",
+            "cause": "モータとドライブの出力が不一致",
+            "solution": "出力が適合するドライブに交換してください。"
+        },
+        "es": {
+            "description": "Sobrecarga del driver",
+            "cause": "Potencia del motor y del driver no coinciden",
+            "solution": "Reemplace con un driver de potencia compatible"
+        }
+    },
+    {
+        "id": 29056,
+        "level": 0,
+        "en": {
+            "description": "Motor overload",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电机过载",
+            "cause": "1.负载过重，实效转矩超过额定转矩，长时间持续运转。2.增益调整不良导致发振、摆动动作。电机出现振动、异音。3.电机配线错误、断线。4.机械受到碰撞、机械突然变重，机械扭曲。5.制动器未打开时，电机动作。6.在多台机械配线中，误将电机线连接到其它轴，错误配线。",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "モータ過負荷",
+            "cause": "1.過負荷による定格トルク超過運転 2.ゲイン調整不良による発振・振動 3.配線ミスまたは断線 4.衝突や機械的歪みによる負荷増大 5.ブレーキ解除忘れ 6.他軸への誤配線",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Sobrecarga del motor",
+            "cause": "1. Carga excesiva 2. Oscilación por mal ajuste de ganancia 3. Error de cableado 4. Colisión o deformación mecánica 5. Freno no liberado 6. Cableado incorrecto a otro eje",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 28961,
+        "level": 0,
+        "en": {
+            "description": "Overheating protection for blocked motors",
+            "cause": "",
+            "solution": "Check whether the hardware is working properly, or contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电机堵转过热保护",
+            "cause": "1.电机被机械卡主 2.驱动器U V W输出缺相或者相序错误",
+            "solution": "检查硬件是否正常，或联系技术支持工程师"
+        },
+        "jp": {
+            "description": "モータロック過熱保護",
+            "cause": "1.機械的なモータ拘束（ロック） 2.ドライブUVW出力の欠相または相順序エラー",
+            "solution": "ハードウェアが正常か確認するか、技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Protección contra sobrecalentamiento por motor bloqueado",
+            "cause": "1. Motor bloqueado mecánicamente 2. Falta de fase o error de secuencia en salida UVW del driver",
+            "solution": "Verifique el hardware o contacte a soporte técnico"
+        }
+    },
+    {
+        "id": 17168,
+        "level": 0,
+        "en": {
+            "description": "Radiator overheating",
+            "cause": "",
+            "solution": "Drop the environment temperature, or contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "散热器过热",
+            "cause": "1.环境温度过高2.驱动器风扇损坏 3.伺服驱动器内部故障",
+            "solution": "降低环境温度，或联系技术支持工程师"
+        },
+        "jp": {
+            "description": "ヒートシンク過熱",
+            "cause": "1.周囲温度が高すぎる 2.冷却ファンの故障 3.サーボドライブ内部故障",
+            "solution": "周囲温度を下げるか、技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Sobrecalentamiento del radiador",
+            "cause": "1. Temperatura ambiente alta 2. Ventilador dañado 3. Fallo interno del driver",
+            "solution": "Baje la temperatura ambiente o contacte a soporte técnico"
+        }
+    },
+    {
+        "id": 29571,
+        "level": 0,
+        "en": {
+            "description": "Encoder battery failure",
+            "cause": "",
+            "solution": "Connect battery, or contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器电池失效",
+            "cause": "1.断电期间，编码器未接电池 2.编码器电池电压过低",
+            "solution": "接上电池, 或联系技术支持工程"
+        },
+        "jp": {
+            "description": "エンコーダバッテリー切れ",
+            "cause": "1.電源オフ時にバッテリー未接続 2.バッテリー電圧低下",
+            "solution": "バッテリーを接続するか、技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de batería del encoder",
+            "cause": "1. Batería desconectada al apagar 2. Voltaje de batería bajo",
+            "solution": "Conecte la batería o contacte a soporte técnico"
+        }
+    },
+    {
+        "id": 29490,
+        "level": 0,
+        "en": {
+            "description": "Encoder multi-turn count error",
+            "cause": "",
+            "solution": "Replace the motor"
+        },
+        "zh_CN": {
+            "description": "编码器多圈计数错误",
+            "cause": "编码器故障",
+            "solution": "更换电机"
+        },
+        "jp": {
+            "description": "エンコーダ多回転カウントエラー",
+            "cause": "エンコーダの故障",
+            "solution": "モータを交換してください。"
+        },
+        "es": {
+            "description": "Error de conteo multivuelta del encoder",
+            "cause": "Fallo del encoder",
+            "solution": "Reemplace el motor"
+        }
+    },
+    {
+        "id": 29491,
+        "level": 0,
+        "en": {
+            "description": "Encoder multi-turn count overflow",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器多圈计数溢出",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダ多回転カウントオーバーフロー",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Desbordamiento de conteo multivuelta del encoder",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29492,
+        "level": 0,
+        "en": {
+            "description": "Encoder interference",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器干扰",
+            "cause": "编码器Z信号倍干扰，导致Z信号对应角度变化过大",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダ干渉（ノイズ）",
+            "cause": "Z相信号へのノイズ干渉により角度変化が過大",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Interferencia del encoder",
+            "cause": "Ruido en señal Z causa cambio excesivo de ángulo",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29493,
+        "level": 0,
+        "en": {
+            "description": "External encoder scale failure",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "外部编码器标尺故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "外部エンコーダスケール障害",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de escala de encoder externo",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29494,
+        "level": 0,
+        "en": {
+            "description": "Encoder data abnormalities",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器数据异常",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダデータ異常",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Anomalías en datos del encoder",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29495,
+        "level": 0,
+        "en": {
+            "description": "Encoder return checksum exception",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器回送校验异常",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダ返送チェックサム異常",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Excepción de suma de comprobación de retorno del encoder",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29496,
+        "level": 0,
+        "en": {
+            "description": "Loss of encoder Z signal",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器Z信号丢失",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダZ信号損失",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Pérdida de señal Z del encoder",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 34321,
+        "level": 0,
+        "en": {
+            "description": "Excessive position deviation",
+            "cause": "",
+            "solution": "Check whether the motor is working properly, or contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "位置偏差过大",
+            "cause": "1.电机未旋转 2.驱动器增益偏小 3.相对于运行条件，H0A.08设置过小",
+            "solution": "1.确定电机是否被卡住 2.正确设置增益系数 3.设置合理的H0A.08的值"
+        },
+        "jp": {
+            "description": "位置偏差過大",
+            "cause": "1.モータが回転していない 2.ドライブゲインが小さすぎる 3.パラメータH0A.08の設定が小さすぎる",
+            "solution": "1.モータが拘束されていないか確認してください 2.ゲインを適切に設定してください 3.H0A.08を適切な値に設定してください"
+        },
+        "es": {
+            "description": "Desviación de posición excesiva",
+            "cause": "1. Motor no gira 2. Ganancia del driver baja 3. Valor H0A.08 muy bajo",
+            "solution": "1. Verifique si el motor está atascado 2. Ajuste la ganancia 3. Ajuste H0A.08"
+        }
+    },
+    {
+        "id": 34322,
+        "level": 0,
+        "en": {
+            "description": "Position command too large",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "位置指令过大",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "位置指令過大",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Comando de posición demasiado grande",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 34323,
+        "level": 0,
+        "en": {
+            "description": "Excessive deviation from fully closed-loop position",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "全闭环位置偏差过大",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "フルクローズドループ位置偏差過大",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Desviación excesiva de posición de bucle completamente cerrado",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 25380,
+        "level": 0,
+        "en": {
+            "description": "Electronic gear setting overrun",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电子齿轮设定超限",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "電子ギア設定超過",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Desbordamiento de ajuste de engranaje electrónico",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 25381,
+        "level": 0,
+        "en": {
+            "description": "Wrong parameter setting for fully closed loop function",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "全闭环功能参数设置错误",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "フルクローズドループ機能パラメータ設定ミス",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Configuración incorrecta de parámetros para función de bucle cerrado",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 25382,
+        "level": 0,
+        "en": {
+            "description": "Software position upper and lower limits set incorrectly",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "软件位置上下限设置错误",
+            "cause": "对象字典0x607D-01h设置的数值小于0x607D-02h的值",
+            "solution": "正确的设置0x607D-01h，0x607D-02h的值"
+        },
+        "jp": {
+            "description": "ソフトウェア位置上下限設定ミス",
+            "cause": "上限設定値(0x607D-01h)が下限設定値(0x607D-02h)より小さい",
+            "solution": "0x607D-01hと0x607D-02hを正しく設定してください。"
+        },
+        "es": {
+            "description": "Límites superior e inferior de posición de software incorrectos",
+            "cause": "Valor 0x607D-01h menor que 0x607D-02h",
+            "solution": "Configure correctamente los valores 0x607D-01h y 0x607D-02h"
+        }
+    },
+    {
+        "id": 25383,
+        "level": 0,
+        "en": {
+            "description": "Wrong home position offset setting",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "原点偏置设置错误",
+            "cause": "原点偏置值在软件位置上下限之外",
+            "solution": "正确的设置0x607D-01h，0x607D-02h的值，保证原点偏置值0x607C介于二者之间"
+        },
+        "jp": {
+            "description": "原点オフセット設定ミス",
+            "cause": "原点オフセット値がソフトウェアリミット範囲外",
+            "solution": "原点オフセット(0x607C)が上下限内に収まるよう設定してください。"
+        },
+        "es": {
+            "description": "Configuración incorrecta de compensación de origen",
+            "cause": "Compensación fuera de límites de software",
+            "solution": "Ajuste límites para incluir la compensación de origen (0x607C)"
+        }
+    },
+    {
+        "id": 30083,
+        "level": 0,
+        "en": {
+            "description": "Loss of synchronisation",
+            "cause": "",
+            "solution": ""
+        },
+        "zh_CN": {
+            "description": "同步丢失",
+            "cause": "同步通信时，主站同步信号丢失",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "同期損失",
+            "cause": "マスタ局からの同期信号損失",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Pérdida de sincronización",
+            "cause": "Pérdida de señal de sincronización del maestro",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 30081,
+        "level": 0,
+        "en": {
+            "description": "Unburned XML configuration file",
+            "cause": "",
+            "solution": "Burn the XML configuration file"
+        },
+        "zh_CN": {
+            "description": "未烧录XML配置文件",
+            "cause": "未烧录设备配置文件",
+            "solution": "烧录设备配置文件"
+        },
+        "jp": {
+            "description": "XML設定ファイル未書き込み",
+            "cause": "デバイス設定ファイルが書き込まれていません",
+            "solution": "設定ファイルを書き込んでください。"
+        },
+        "es": {
+            "description": "Archivo de configuración XML no grabado",
+            "cause": "Archivo de configuración no grabado",
+            "solution": "Grabe el archivo de configuración XML"
+        }
+    },
+    {
+        "id": 65298,
+        "level": 0,
+        "en": {
+            "description": "Network initialization failure",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "网络初始化失败",
+            "cause": "1.未烧录FPGA固件 2.未烧录设备配置文件 3.驱动器故障",
+            "solution": "1.烧录FPGA故障 2.烧录设备配置文件 3.更换伺服驱动器"
+        },
+        "jp": {
+            "description": "ネットワーク初期化失敗",
+            "cause": "1.FPGAファームウェア未書き込み 2.設定ファイル未書き込み 3.ドライブ故障",
+            "solution": "1.FPGA書き込み 2.設定ファイル書き込み 3.ドライブ交換"
+        },
+        "es": {
+            "description": "Fallo de inicialización de red",
+            "cause": "1. Firmware FPGA no grabado 2. Configuración no grabada 3. Fallo driver",
+            "solution": "1. Grabe firmware FPGA 2. Grabe configuración 3. Reemplace driver"
+        }
+    },
+    {
+        "id": 30082,
+        "level": 0,
+        "en": {
+            "description": "Sync cycle configuration error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "同步周期配置错误",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "同期サイクル設定エラー",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error de configuración de ciclo de sincronización",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 30084,
+        "level": 0,
+        "en": {
+            "description": "Excessive synchronisation period error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "同步周期误差过大",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "同期周期誤差過大",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error excesivo de periodo de sincronización",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 25384,
+        "level": 0,
+        "en": {
+            "description": "Fault in crossover pulse output setting",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "分频脉冲输出设定故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "分周パルス出力設定障害",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo en ajuste de salida de pulso cruzado",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 65521,
+        "level": 0,
+        "en": {
+            "description": "Zero return timeout fault",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "回零点超时故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "原点復帰タイムアウト",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de tiempo de espera de retorno a cero",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29570,
+        "level": 0,
+        "en": {
+            "description": "Encoder battery warning",
+            "cause": "",
+            "solution": "Replace battery"
+        },
+        "zh_CN": {
+            "description": "编码器电池警告",
+            "cause": "电池电压低于3.0V",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダバッテリー警告",
+            "cause": "バッテリー電圧が3.0V未満",
+            "solution": "バッテリーを交換してください。"
+        },
+        "es": {
+            "description": "Advertencia de batería del encoder",
+            "cause": "Voltaje de batería inferior a 3.0V",
+            "solution": "Reemplace la batería"
+        }
+    },
+    {
+        "id": 21570,
+        "level": 0,
+        "en": {
+            "description": "DI emergency brake",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "DI紧急刹车",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "DI緊急停止",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Freno de emergencia DI",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 12851,
+        "level": 0,
+        "en": {
+            "description": "Motor overload warning",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电机过载警告",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "モータ過負荷警告",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Advertencia de sobrecarga del motor",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 12817,
+        "level": 0,
+        "en": {
+            "description": "Brake resistor overload alarm",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "制动电阻过载报警",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "制動抵抗過負荷アラーム",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Alarma de sobrecarga de resistencia de frenado",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 25385,
+        "level": 0,
+        "en": {
+            "description": "External braking resistor too small",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "外接制动电阻过小",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "外部制動抵抗が小さすぎます",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Resistencia de frenado externa demasiado pequeña",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 13105,
+        "level": 0,
+        "en": {
+            "description": "Motor power cable disconnection",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电机动力线断线",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "モータ動力線断線",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Desconexión del cable de alimentación del motor",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 25386,
+        "level": 0,
+        "en": {
+            "description": "Change of parameters requires re-powering to take effect",
+            "cause": "",
+            "solution": "Clear the alarm and power on again"
+        },
+        "zh_CN": {
+            "description": "变更参数需要重新上电生效",
+            "cause": "修改的参数属于断电生效参数",
+            "solution": "清除告警，并重新上电"
+        },
+        "jp": {
+            "description": "パラメータ変更有効化には再電源投入が必要",
+            "cause": "変更されたパラメータは電源再投入後に有効になるタイプです",
+            "solution": "アラームをクリアし、電源を再投入してください。"
+        },
+        "es": {
+            "description": "El cambio de parámetros requiere reinicio para surtir efecto",
+            "cause": "Los parámetros modificados requieren reinicio",
+            "solution": "Borre la alarma y encienda de nuevo"
+        }
+    },
+    {
+        "id": 30208,
+        "level": 0,
+        "en": {
+            "description": "Frequent parameter storage",
+            "cause": "",
+            "solution": "Check whether the upper computer is working normal, or contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "参数存储频繁",
+            "cause": "上位机系统反复重新更改参数",
+            "solution": "检查上位机是否工作异常，或联系技术支持工程师"
+        },
+        "jp": {
+            "description": "頻繁なパラメータ保存",
+            "cause": "上位システムが繰り返しパラメータを変更している",
+            "solution": "上位システムが正常か確認するか、技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Almacenamiento frecuente de parámetros",
+            "cause": "El sistema superior cambia los parámetros repetidamente",
+            "solution": "Verifique si el ordenador superior funciona normal o contacte a soporte técnico"
+        }
+    },
+    {
+        "id": 21571,
+        "level": 0,
+        "en": {
+            "description": "Forward overtravel warning",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "正向超程警告",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "正方向オーバートラベル警告",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Advertencia de sobrecarrera positiva (adelante)",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 21572,
+        "level": 0,
+        "en": {
+            "description": "Reverse overtravel warning",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "反向超程警告",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "逆方向オーバートラベル警告",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Advertencia de sobrecarrera negativa (atrás)",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29569,
+        "level": 0,
+        "en": {
+            "description": "Internal failure of the encoder",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器内部故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダ内部故障",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo interno del encoder",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 12597,
+        "level": 0,
+        "en": {
+            "description": "Input phase failure warning",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "输入缺相警告",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "入力欠相警告",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Advertencia de falta de fase de entrada",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 65432,
+        "level": 0,
+        "en": {
+            "description": "Zero return mode setting error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "回零模式设置错误",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "原点復帰モード設定エラー",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error de configuración del modo de retorno a cero",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 65344,
+        "level": 0,
+        "en": {
+            "description": "Parameter recognition failure",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "参数辨识失败",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "パラメータ識別失敗",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de reconocimiento de parámetros",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 21121,
+        "level": 0,
+        "en": {
+            "description": "internal error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "内部错误",
+            "cause": "看门狗复位",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "内部エラー",
+            "cause": "ウォッチドッグリセット",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error interno",
+            "cause": "Reinicio del perro guardián (watchdog)",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29956,
+        "level": 0,
+        "en": {
+            "description": "FPGA configuration error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "FPGA配置错误",
+            "cause": "FPGA初始化失败",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "FPGA設定エラー",
+            "cause": "FPGA初期化失敗",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error de configuración FPGA",
+            "cause": "Fallo de inicialización de FPGA",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 51020,
+        "level": 0,
+        "en": {
+            "description": "Driver board identification error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "驱动板辨识错误",
+            "cause": "PowerID错误",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "ドライブボード識別エラー",
+            "cause": "PowerIDエラー",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error de identificación de la placa del driver",
+            "cause": "Error de PowerID",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29568,
+        "level": 0,
+        "en": {
+            "description": "Encoder connection error",
+            "cause": "",
+            "solution": "Check the cable connection of encoder, or contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器连接错误",
+            "cause": "1.编码器插头松动 2.编码器类型设置错误 3.电机编码器损坏 4.驱动器故障",
+            "solution": "请检查编码器接线是否正常，或联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダ接続エラー",
+            "cause": "1.エンコーダプラグの緩み 2.エンコーダタイプ設定ミス 3.モータエンコーダの破損 4.ドライブの故障",
+            "solution": "エンコーダの配線を確認するか、技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error de conexión del encoder",
+            "cause": "1. Enchufe flojo 2. Error de tipo de encoder 3. Encoder dañado 4. Fallo del driver",
+            "solution": "Verifique el cableado o contacte a soporte técnico"
+        }
+    },
+    {
+        "id": 8992,
+        "level": 0,
+        "en": {
+            "description": "Software overcurrent",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "软件过流",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "ソフトウェア過電流",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Sobrecorriente de software",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 9088,
+        "level": 0,
+        "en": {
+            "description": "Current zero point too large",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "电流零点过大",
+            "cause": "电流采样模块自举失败",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "電流ゼロ点過大",
+            "cause": "電流サンプリングモジュールのブートストラップ失敗",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Punto cero de corriente demasiado grande",
+            "cause": "Fallo de arranque del módulo de muestreo de corriente",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 30080,
+        "level": 0,
+        "en": {
+            "description": "EtherCAT communication failure",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "EtherCAT通讯故障",
+            "cause": "EtherCAT通讯断开",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "EtherCAT通信障害",
+            "cause": "EtherCAT通信切断",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de comunicación EtherCAT",
+            "cause": "Comunicación EtherCAT desconectada",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 33921,
+        "level": 0,
+        "en": {
+            "description": "Excessive speed tracking error",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "速度跟踪误差过大",
+            "cause": "1.电机堵转 2.UVW输出断开 3.转矩输出限制 4.驱动器增益设置过小 5.驱动器或者电机损坏",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "速度追従誤差過大",
+            "cause": "1.モータロック 2.UVW出力断線 3.トルク制限 4.ドライブゲイン設定過小 5.ドライブまたはモータの破損",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Error excesivo de seguimiento de velocidad",
+            "cause": "1. Motor bloqueado 2. UVW desconectado 3. Límite de par 4. Ganancia baja 5. Daño en motor o driver",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 21120,
+        "level": 0,
+        "en": {
+            "description": "STO Warning",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "STO警告",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "STO警告",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Advertencia STO (Safe Torque Off)",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 21569,
+        "level": 0,
+        "en": {
+            "description": "Upper and lower board connection failure",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "上下板连接故障",
+            "cause": "伺服控制板与驱动板连接异常",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "上下ボード接続障害",
+            "cause": "サーボ制御ボードとドライブボードの接続異常",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de conexión entre placas superior e inferior",
+            "cause": "Anomalía en conexión entre placa de control y driver",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 8980,
+        "level": 0,
+        "en": {
+            "description": "Busbar overcurrent",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "母线过流",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "母線（バス）過電流",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Sobrecorriente de la barra colectora (Busbar)",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 17169,
+        "level": 0,
+        "en": {
+            "description": "Damaged or uninstalled temperature measuring resistors",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "测温电阻损坏或者未安装",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "温度測定抵抗の損傷または未装着",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Resistencias de medición de temperatura dañadas o no instaladas",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 29572,
+        "level": 0,
+        "en": {
+            "description": "Encoder Eeprom reading CRC fault",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "编码器Eeprom读取CRC故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "エンコーダEEPROM読み取りCRCエラー",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallo de CRC en lectura de EEPROM del encoder",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    },
+    {
+        "id": 12928,
+        "level": 0,
+        "en": {
+            "description": "Servo and motor power matching faults",
+            "cause": "",
+            "solution": "System error, please contact technical support engineer"
+        },
+        "zh_CN": {
+            "description": "伺服和电机功率匹配故障",
+            "cause": "",
+            "solution": "系统错误，请联系技术支持工程师"
+        },
+        "jp": {
+            "description": "サーボとモータの電力不整合",
+            "cause": "",
+            "solution": "システムエラーです。技術サポートエンジニアに連絡してください。"
+        },
+        "es": {
+            "description": "Fallos de coincidencia de potencia entre servo y motor",
+            "cause": "",
+            "solution": "Error del sistema, contacte al ingeniero de soporte técnico"
+        }
+    }
+
+
+    
+]

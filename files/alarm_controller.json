@@ -1,0 +1,4900 @@
+[
+  {
+    "id": 0,
+    "level": 0,
+    "en": {
+      "description": "No error",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "无错误",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "エラーなし",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Sin error",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 1,
+    "level": 0,
+    "en": {
+      "description": "UniIO Borad dropped",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "通用IO板掉线",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "汎用IOボード通信切断",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Placa UniIO desconectada",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 2,
+    "level": 0,
+    "en": {
+      "description": "Axis 1 dropped",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "关节1掉线",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "軸1（関節1）通信切断",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Eje 1 desconectado",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 3,
+    "level": 0,
+    "en": {
+      "description": "Axis 2 dropped",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "关节2掉线",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "軸2（関節2）通信切断",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Eje 2 desconectado",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 4,
+    "level": 0,
+    "en": {
+      "description": "Axis 3 dropped",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "关节3掉线",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "軸3（関節3）通信切断",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Eje 3 desconectado",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 5,
+    "level": 0,
+    "en": {
+      "description": "Axis 4 dropped",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "关节4掉线",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "軸4（関節4）通信切断",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Eje 4 desconectado",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 16,
+    "level": 5,
+    "en": {
+      "description": "Inverse kinematics error with singularity",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "规划位置接近臂奇异点",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "特異点による逆運動学エラー",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Error de cinemática inversa por singularidad",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 17,
+    "level": 5,
+    "en": {
+      "description": "Inverse kinematics error with no solution",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "逆解算无解",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "逆運動学の解なし",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Error de cinemática inversa sin solución",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 18,
+    "level": 5,
+    "en": {
+      "description": "Target position triggers joint limit",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "目标位置触发关节限位",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "目標位置が関節リミットに抵触",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "La posición objetivo activa el límite de la articulación",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 19,
+    "level": 5,
+    "en": {
+      "description": "Duplicated data in JUMP or ARC or Circles instruction",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "JUMP或ARC或Circles指令点位重复",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "JUMP/ARC/Circles命令でのデータ重複",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Datos duplicados en instrucción JUMP, ARC o Circles",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 20,
+    "level": 5,
+    "en": {
+      "description": "Wrong input parameters for arc",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "圆弧输入参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "円弧パラメータ入力エラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros de entrada incorrectos para arco",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 21,
+    "level": 5,
+    "en": {
+      "description": "The Start and the End is negative or the zLimit is below the start and end points",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "抬升高度、下降高度为负或者zLimit低于起始点和结束点的高度",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "開始点と終了点が負、またはzLimitが開始点と終了点より低い",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "El inicio y el final son negativos o el zLimit está por debajo de los puntos inicial y final",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 22,
+    "level": 5,
+    "en": {
+      "description": "Wrong arm orientation switch",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "手势切换错误",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "アーム方向（手系）切り替えエラー",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Cambio de orientación del brazo incorrecto",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 23,
+    "level": 5,
+    "en": {
+      "description": "Plan point during linear motion out of working area",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "直线运动过程中规划点超出工作空间",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "直線動作の計画点が動作範囲外",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Punto de planificación durante movimiento lineal fuera del área de trabajo",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 24,
+    "level": 5,
+    "en": {
+      "description": "Plan point during circular arc motion out of working area",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "圆弧运动过程中规划点超出工作空间",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "円弧動作の計画点が動作範囲外",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Punto de planificación durante movimiento de arco circular fuera del área de trabajo",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 25,
+    "level": 5,
+    "en": {
+      "description": "Wrong mode for motion instruction",
+      "cause": "",
+      "solution": "Internal software error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "运动指令模式错误",
+      "cause": "",
+      "solution": "内部软件错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "動作命令モードエラー",
+      "cause": "",
+      "solution": "内部ソフトウェアエラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Modo incorrecto para instrucción de movimiento",
+      "cause": "",
+      "solution": "Error interno de software, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 26,
+    "level": 5,
+    "en": {
+      "description": "Wrong input parameters for speed",
+      "cause": "",
+      "solution": "input correct parameter"
+    },
+    "zh_CN": {
+      "description": "速度输入参数错误",
+      "cause": "",
+      "solution": "输入正确的参数"
+    },
+    "jp": {
+      "description": "速度パラメータ入力エラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros de entrada incorrectos para velocidad",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 27,
+    "level": 5,
+    "en": {
+      "description": "Wrong trajectory motion plan of continuous path",
+      "cause": "",
+      "solution": "input correct parameter"
+    },
+    "zh_CN": {
+      "description": "CP轨迹运动规划错误",
+      "cause": "",
+      "solution": "输入正确的参数"
+    },
+    "jp": {
+      "description": "CP（連続パス）軌道動作計画エラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Plan de movimiento de trayectoria incorrecto de ruta continua",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 28,
+    "level": 5,
+    "en": {
+      "description": "Wrong input parameters for circle",
+      "cause": "",
+      "solution": "input correct parameter"
+    },
+    "zh_CN": {
+      "description": "整圆输入参数错误",
+      "cause": "",
+      "solution": "输入正确的参数"
+    },
+    "jp": {
+      "description": "円パラメータ入力エラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros de entrada incorrectos para círculo",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 29,
+    "level": 5,
+    "en": {
+      "description": "Plan point during circular circle motion out of working circle",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "整圆运动过程中规划点超出工作空间",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "円動作の計画点が動作範囲外",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Punto de planificación durante movimiento circular fuera del círculo de trabajo",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 30,
+    "level": 5,
+    "en": {
+      "description": "Inching target position inaccessible",
+      "cause": "",
+      "solution": "Reverse inch out of limit"
+    },
+    "zh_CN": {
+      "description": "寸动目标位置不可达",
+      "cause": "",
+      "solution": "反向寸动离开限位"
+    },
+    "jp": {
+      "description": "インチング（寸動）目標位置到達不可",
+      "cause": "",
+      "solution": "リミットから離れる方向へインチングしてください。"
+    },
+    "es": {
+      "description": "Posición objetivo de avance lento inaccesible",
+      "cause": "",
+      "solution": "Avance lento inverso fuera del límite"
+    }
+  },
+  {
+    "id": 32,
+    "level": 5,
+    "en": {
+      "description": "Inverse kinematics singularity during moving",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "运动过程逆解算奇异",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "動作中の逆運動学特異点",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Singularidad de cinemática inversa durante el movimiento",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 33,
+    "level": 5,
+    "en": {
+      "description": "Inverse kinematics with no solution during moving",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "运动过程逆解算无解",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "動作中の逆運動学解なし",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Cinemática inversa sin solución durante el movimiento",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 34,
+    "level": 5,
+    "en": {
+      "description": "Inverse kinematcis with result out of working area",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "运动过程逆解算限位",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "動作中の逆運動学結果が動作範囲外（リミット）",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Cinemática inversa con resultado fuera del área de trabajo",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 48,
+    "level": 5,
+    "en": {
+      "description": "Joint1 overspeed",
+      "cause": "",
+      "solution": "Reset the speed or re-select the movement point away from the singularity"
+    },
+    "zh_CN": {
+      "description": "关节1超速",
+      "cause": "",
+      "solution": "重新设置速度或重新选取运动点位远离奇异点"
+    },
+    "jp": {
+      "description": "関節1速度超過",
+      "cause": "",
+      "solution": "速度を再設定するか、特異点から離れた動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Exceso de velocidad en Articulación 1",
+      "cause": "",
+      "solution": "Restablezca la velocidad o vuelva a seleccionar el punto de movimiento lejos de la singularidad"
+    }
+  },
+  {
+    "id": 49,
+    "level": 5,
+    "en": {
+      "description": "Joint2 overspeed",
+      "cause": "",
+      "solution": "Reset the speed or re-select the movement point away from the singularity"
+    },
+    "zh_CN": {
+      "description": "关节2超速",
+      "cause": "",
+      "solution": "重新设置速度或重新选取运动点位远离奇异点"
+    },
+    "jp": {
+      "description": "関節2速度超過",
+      "cause": "",
+      "solution": "速度を再設定するか、特異点から離れた動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Exceso de velocidad en Articulación 2",
+      "cause": "",
+      "solution": "Restablezca la velocidad o vuelva a seleccionar el punto de movimiento lejos de la singularidad"
+    }
+  },
+  {
+    "id": 50,
+    "level": 5,
+    "en": {
+      "description": "Joint3 overspeed",
+      "cause": "",
+      "solution": "Reset the speed or re-select the movement point away from the singularity"
+    },
+    "zh_CN": {
+      "description": "关节3超速",
+      "cause": "",
+      "solution": "重新设置速度或重新选取运动点位远离奇异点"
+    },
+    "jp": {
+      "description": "関節3速度超過",
+      "cause": "",
+      "solution": "速度を再設定するか、特異点から離れた動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Exceso de velocidad en Articulación 3",
+      "cause": "",
+      "solution": "Restablezca la velocidad o vuelva a seleccionar el punto de movimiento lejos de la singularidad"
+    }
+  },
+  {
+    "id": 51,
+    "level": 5,
+    "en": {
+      "description": "Joint4 overspeed",
+      "cause": "",
+      "solution": "Reset the speed or re-select the movement point away from the singularity"
+    },
+    "zh_CN": {
+      "description": "关节4超速",
+      "cause": "",
+      "solution": "重新设置速度或重新选取运动点位远离奇异点"
+    },
+    "jp": {
+      "description": "関節4速度超過",
+      "cause": "",
+      "solution": "速度を再設定するか、特異点から離れた動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Exceso de velocidad en Articulación 4",
+      "cause": "",
+      "solution": "Restablezca la velocidad o vuelva a seleccionar el punto de movimiento lejos de la singularidad"
+    }
+  },
+  {
+    "id": 52,
+    "level": 5,
+    "en": {
+      "description": "Joint1 position out of range",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节1位置超差",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節1位置偏差過大",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Posición de Articulación 1 fuera de rango",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 53,
+    "level": 5,
+    "en": {
+      "description": "Joint2 position lag error",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节2位置超差",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節2位置偏差過大",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Error de retraso de posición de Articulación 2",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 54,
+    "level": 5,
+    "en": {
+      "description": "Joint3 position lag error",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节3位置超差",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節3位置偏差過大",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Error de retraso de posición de Articulación 3",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 55,
+    "level": 5,
+    "en": {
+      "description": "Joint4 position lag error",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节4位置超差",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節4位置偏差過大",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Error de retraso de posición de Articulación 4",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 64,
+    "level": 5,
+    "en": {
+      "description": "Joint1 exceeds positive limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节1正向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節1正方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 1 excede el límite positivo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 65,
+    "level": 5,
+    "en": {
+      "description": "Joint1 exceeds negative limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节1负向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節1負方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 1 excede el límite negativo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 66,
+    "level": 5,
+    "en": {
+      "description": "Joint2 exceeds positive limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节2正向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節2正方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 2 excede el límite positivo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 67,
+    "level": 5,
+    "en": {
+      "description": "Joint2 exceeds negative limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节2负向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節2負方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 2 excede el límite negativo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 68,
+    "level": 5,
+    "en": {
+      "description": "Joint3 exceeds positive limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节3正向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節3正方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 3 excede el límite positivo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 69,
+    "level": 5,
+    "en": {
+      "description": "Joint3 exceeds negative limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节3负向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節3負方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 3 excede el límite negativo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 70,
+    "level": 5,
+    "en": {
+      "description": "Joint4 exceeds positive limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节4正向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節4正方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 4 excede el límite positivo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 71,
+    "level": 5,
+    "en": {
+      "description": "Joint4 exceeds negative limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "关节4负向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "関節4負方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación 4 excede el límite negativo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 72,
+    "level": 5,
+    "en": {
+      "description": "Parallelogram positive limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "平行四边形正向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "平行リンク正方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Límite positivo del paralelogramo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 73,
+    "level": 5,
+    "en": {
+      "description": "Parallelogram negative limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "平行四边形负向限位",
+      "cause": "",
+      "solution": "反向点动脱离限位"
+    },
+    "jp": {
+      "description": "平行リンク負方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Límite negativo del paralelogramo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 74,
+    "level": 5,
+    "en": {
+      "description": "Joint6 exceeds positive limit",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "关节6正向限位",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "関節6正方向リミット超過",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Articulación 6 excede el límite positivo",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 75,
+    "level": 5,
+    "en": {
+      "description": "Joint6 exceeds negative limit",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "关节6负向限位",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "関節6負方向リミット超過",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Articulación 6 excede el límite negativo",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 80,
+    "level": 0,
+    "en": {
+      "description": "Joint1 lose step",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节1位置丢失",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節1脱調（ステップアウト）",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Pérdida de paso en Articulación 1",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 81,
+    "level": 0,
+    "en": {
+      "description": "Joint2 lose step",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节2位置丢失",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節2脱調（ステップアウト）",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Pérdida de paso en Articulación 2",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 82,
+    "level": 0,
+    "en": {
+      "description": "Joint3 lose step",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节3位置丢失",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節3脱調（ステップアウト）",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Pérdida de paso en Articulación 3",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 83,
+    "level": 0,
+    "en": {
+      "description": "Joint4 lose step",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "关节4位置丢失",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "関節4脱調（ステップアウト）",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Pérdida de paso en Articulación 4",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 84,
+    "level": 5,
+    "en": {
+      "description": "Algorithm timeout",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "算法超时",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "アルゴリズムタイムアウト",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Tiempo de espera del algoritmo",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 85,
+    "level": 0,
+    "en": {
+      "description": "Hardware emergency stop button press or software emergency stop trigger",
+      "cause": "",
+      "solution": "If the hardware emergency stop button is pressed, release the hardware emergency stop button; if the software emergency stop triggers, click the software emergency stop button again"
+    },
+    "zh_CN": {
+      "description": "硬件急停按钮按下或软件急停触发",
+      "cause": "",
+      "solution": "如果硬件急停按钮按下则松开硬件急停按钮，如果软件急停触发则再次点击软件急停按钮"
+    },
+    "jp": {
+      "description": "ハードウェア緊急停止ボタン押下またはソフトウェア緊急停止トリガー",
+      "cause": "",
+      "solution": "ハードウェアボタンが押されている場合は解除してください。ソフトウェアトリガーの場合は再度ソフトウェア緊急停止ボタンをクリックしてください。"
+    },
+    "es": {
+      "description": "Botón de parada de emergencia de hardware presionado o disparador de parada de emergencia de software",
+      "cause": "",
+      "solution": "Si el botón de hardware está presionado, libérelo; si es software, haga clic en el botón de nuevo"
+    }
+  },
+  {
+    "id": 86,
+    "level": 0,
+    "en": {
+      "description": "User emergency button pressed",
+      "cause": "",
+      "solution": "Release the user emergency stop button"
+    },
+    "zh_CN": {
+      "description": "用户急停被按下",
+      "cause": "",
+      "solution": "松开用户急停按钮"
+    },
+    "jp": {
+      "description": "ユーザー緊急停止ボタン押下",
+      "cause": "",
+      "solution": "ユーザー緊急停止ボタンを解除してください。"
+    },
+    "es": {
+      "description": "Botón de emergencia de usuario presionado",
+      "cause": "",
+      "solution": "Libere el botón de parada de emergencia del usuario"
+    }
+  },
+  {
+    "id": 96,
+    "level": 0,
+    "en": {
+      "description": "Joint1 drive alarm",
+      "cause": "",
+      "solution": "Check if the communication of joint 1 is normal and then clear the error"
+    },
+    "zh_CN": {
+      "description": "关节一伺服报警",
+      "cause": "",
+      "solution": "检查关节1通信是否正常再清除错误"
+    },
+    "jp": {
+      "description": "関節1ドライブ（サーボ）アラーム",
+      "cause": "",
+      "solution": "関節1の通信が正常か確認してからエラーをクリアしてください。"
+    },
+    "es": {
+      "description": "Alarma del driver de Articulación 1",
+      "cause": "",
+      "solution": "Compruebe si la comunicación es normal y borre el error"
+    }
+  },
+  {
+    "id": 97,
+    "level": 0,
+    "en": {
+      "description": "Joint1 Servo power off",
+      "cause": "",
+      "solution": "Re-enable joint 1"
+    },
+    "zh_CN": {
+      "description": "关节一伺服掉电",
+      "cause": "",
+      "solution": "重新使能关节1"
+    },
+    "jp": {
+      "description": "関節1サーボ電源オフ",
+      "cause": "",
+      "solution": "関節1を再度有効化（Enable）してください。"
+    },
+    "es": {
+      "description": "Apagado de servo de Articulación 1",
+      "cause": "",
+      "solution": "Vuelva a habilitar la articulación 1"
+    }
+  },
+  {
+    "id": 98,
+    "level": 0,
+    "en": {
+      "description": "Joint2 drive alarm",
+      "cause": "",
+      "solution": "Check if the communication of joint 2 is normal and then clear the error"
+    },
+    "zh_CN": {
+      "description": "关节二伺服报警",
+      "cause": "",
+      "solution": "检查关节2通信是否正常再清除错误"
+    },
+    "jp": {
+      "description": "関節2ドライブ（サーボ）アラーム",
+      "cause": "",
+      "solution": "関節2の通信が正常か確認してからエラーをクリアしてください。"
+    },
+    "es": {
+      "description": "Alarma del driver de Articulación 2",
+      "cause": "",
+      "solution": "Compruebe si la comunicación es normal y borre el error"
+    }
+  },
+  {
+    "id": 99,
+    "level": 0,
+    "en": {
+      "description": "Joint2 Servo power off",
+      "cause": "",
+      "solution": "Re-enable joint 2"
+    },
+    "zh_CN": {
+      "description": "关节二伺服掉电",
+      "cause": "",
+      "solution": "重新使能关节2"
+    },
+    "jp": {
+      "description": "関節2サーボ電源オフ",
+      "cause": "",
+      "solution": "関節2を再度有効化（Enable）してください。"
+    },
+    "es": {
+      "description": "Apagado de servo de Articulación 2",
+      "cause": "",
+      "solution": "Vuelva a habilitar la articulación 2"
+    }
+  },
+  {
+    "id": 100,
+    "level": 0,
+    "en": {
+      "description": "Joint3 drive alarm",
+      "cause": "",
+      "solution": "Re-enable joint 3"
+    },
+    "zh_CN": {
+      "description": "关节三伺服报警",
+      "cause": "",
+      "solution": "重新使能关节3"
+    },
+    "jp": {
+      "description": "関節3ドライブ（サーボ）アラーム",
+      "cause": "",
+      "solution": "関節3を再度有効化（Enable）してください。"
+    },
+    "es": {
+      "description": "Alarma del driver de Articulación 3",
+      "cause": "",
+      "solution": "Vuelva a habilitar la articulación 3"
+    }
+  },
+  {
+    "id": 101,
+    "level": 0,
+    "en": {
+      "description": "Joint3 Servo power off",
+      "cause": "",
+      "solution": "Re-enable joint 3"
+    },
+    "zh_CN": {
+      "description": "关节三伺服掉电",
+      "cause": "",
+      "solution": "重新使能关节3"
+    },
+    "jp": {
+      "description": "関節3サーボ電源オフ",
+      "cause": "",
+      "solution": "関節3を再度有効化（Enable）してください。"
+    },
+    "es": {
+      "description": "Apagado de servo de Articulación 3",
+      "cause": "",
+      "solution": "Vuelva a habilitar la articulación 3"
+    }
+  },
+  {
+    "id": 102,
+    "level": 0,
+    "en": {
+      "description": "Joint4 drive alarm",
+      "cause": "",
+      "solution": "Re-enable joint 4"
+    },
+    "zh_CN": {
+      "description": "关节四伺服报警",
+      "cause": "",
+      "solution": "重新使能关节4"
+    },
+    "jp": {
+      "description": "関節4ドライブ（サーボ）アラーム",
+      "cause": "",
+      "solution": "関節4を再度有効化（Enable）してください。"
+    },
+    "es": {
+      "description": "Alarma del driver de Articulación 4",
+      "cause": "",
+      "solution": "Vuelva a habilitar la articulación 4"
+    }
+  },
+  {
+    "id": 103,
+    "level": 0,
+    "en": {
+      "description": "Joint4 drive power off",
+      "cause": "",
+      "solution": "Re-enable joint 4"
+    },
+    "zh_CN": {
+      "description": "关节四伺服掉电",
+      "cause": "",
+      "solution": "重新使能关节4"
+    },
+    "jp": {
+      "description": "関節4サーボ電源オフ",
+      "cause": "",
+      "solution": "関節4を再度有効化（Enable）してください。"
+    },
+    "es": {
+      "description": "Apagado de servo de Articulación 4",
+      "cause": "",
+      "solution": "Vuelva a habilitar la articulación 4"
+    }
+  },
+  {
+    "id": 104,
+    "level": 5,
+    "en": {
+      "description": "Robot homing failed",
+      "cause": "",
+      "solution": "Home again"
+    },
+    "zh_CN": {
+      "description": "机器人回零失败",
+      "cause": "",
+      "solution": "重新回零"
+    },
+    "jp": {
+      "description": "ロボット原点復帰失敗",
+      "cause": "",
+      "solution": "再度原点復帰を行ってください。"
+    },
+    "es": {
+      "description": "Fallo de retorno a inicio del robot",
+      "cause": "",
+      "solution": "Vuelva a iniciar (Home)"
+    }
+  },
+  {
+    "id": 105,
+    "level": 5,
+    "en": {
+      "description": "Robot Servo on failed",
+      "cause": "",
+      "solution": "Check whether the hardware is normal and re-enable"
+    },
+    "zh_CN": {
+      "description": "机器人使能失败",
+      "cause": "",
+      "solution": "检查硬件是否正常，重新使能"
+    },
+    "jp": {
+      "description": "ロボットサーボON失敗",
+      "cause": "",
+      "solution": "ハードウェアが正常か確認し、再度有効化（Enable）してください。"
+    },
+    "es": {
+      "description": "Fallo de encendido del servo del robot",
+      "cause": "",
+      "solution": "Verifique hardware y vuelva a habilitar"
+    }
+  },
+  {
+    "id": 106,
+    "level": 5,
+    "en": {
+      "description": "Abnormal conveyor data",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "传送带数据异常",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "コンベアデータ異常",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Datos de cinta transportadora anormales",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 107,
+    "level": 5,
+    "en": {
+      "description": "Abnormal conveyor synchronization",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "传送带同步异常",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "コンベア同期異常",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Sincronización de cinta transportadora anormal",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 108,
+    "level": 5,
+    "en": {
+      "description": "Conveyor conveyor encoder 1 is disconnected",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "传送带编码器1断开连接",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "コンベアエンコーダ1切断",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Encoder 1 de cinta transportadora desconectado",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 109,
+    "level": 5,
+    "en": {
+      "description": "Conveyor conveyor encoder 2 is disconnected",
+      "cause": "",
+      "solution": ""
+    },
+    "zh_CN": {
+      "description": "传送带编码器2断开连接",
+      "cause": "",
+      "solution": ""
+    },
+    "jp": {
+      "description": "コンベアエンコーダ2切断",
+      "cause": "",
+      "solution": ""
+    },
+    "es": {
+      "description": "Encoder 2 de cinta transportadora desconectado",
+      "cause": "",
+      "solution": ""
+    }
+  },
+  {
+    "id": 110,
+    "level": 5,
+    "en": {
+      "description": "Encoder position error",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "伺服编码器数据超差",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "エンコーダ位置偏差過大",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Error de posición del encoder",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 112,
+    "level": 5,
+    "en": {
+      "description": "Collision Detection",
+      "cause": "",
+      "solution": "Keep away from the work area and continue to run"
+    },
+    "zh_CN": {
+      "description": "碰撞检测停机",
+      "cause": "",
+      "solution": "离开工作区域，继续运行"
+    },
+    "jp": {
+      "description": "衝突検知停止",
+      "cause": "",
+      "solution": "作業エリアから離れて、運転を再開してください。"
+    },
+    "es": {
+      "description": "Detección de colisión",
+      "cause": "",
+      "solution": "Manténgase alejado del área de trabajo y continúe ejecutando"
+    }
+  },
+  {
+    "id": 161,
+    "level": 5,
+    "en": {
+      "description": "Error switching drag and drop mode",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "切换拖拽模式错误",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "ドラッグ＆ドロップ（ダイレクトティーチ）モード切替エラー",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Error al cambiar el modo de arrastrar y soltar",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 4096,
+    "level": 5,
+    "en": {
+      "description": "Faield to open mechanical file",
+      "cause": "",
+      "solution": "Check if the file location is correct and restart"
+    },
+    "zh_CN": {
+      "description": "打开机械参数文件失败",
+      "cause": "",
+      "solution": "检查文件位置是否正确并重启"
+    },
+    "jp": {
+      "description": "機械パラメータファイルを開けません",
+      "cause": "",
+      "solution": "ファイルの場所を確認して再起動してください。"
+    },
+    "es": {
+      "description": "Fallo al abrir archivo mecánico",
+      "cause": "",
+      "solution": "Verifique ubicación del archivo y reinicie"
+    }
+  },
+  {
+    "id": 8192,
+    "level": 5,
+    "en": {
+      "description": "Faield to open project file",
+      "cause": "",
+      "solution": "Check if the file location is correct and restart"
+    },
+    "zh_CN": {
+      "description": "打开工程文件失败",
+      "cause": "",
+      "solution": "检查文件位置是否正确并重启"
+    },
+    "jp": {
+      "description": "プロジェクトファイルを開けません",
+      "cause": "",
+      "solution": "ファイルの場所を確認して再起動してください。"
+    },
+    "es": {
+      "description": "Fallo al abrir archivo de proyecto",
+      "cause": "",
+      "solution": "Verifique ubicación del archivo y reinicie"
+    }
+  },
+  {
+    "id": 8193,
+    "level": 5,
+    "en": {
+      "description": "Faield to open program file",
+      "cause": "",
+      "solution": "Check if the file location is correct and restart"
+    },
+    "zh_CN": {
+      "description": "打开程序文件失败",
+      "cause": "",
+      "solution": "检查文件位置是否正确并重启"
+    },
+    "jp": {
+      "description": "プログラムファイルを開けません",
+      "cause": "",
+      "solution": "ファイルの場所を確認して再起動してください。"
+    },
+    "es": {
+      "description": "Fallo al abrir archivo de programa",
+      "cause": "",
+      "solution": "Verifique ubicación del archivo y reinicie"
+    }
+  },
+  {
+    "id": 8194,
+    "level": 5,
+    "en": {
+      "description": "Faield to open global variable file",
+      "cause": "",
+      "solution": "Check if the file location is correct and restart"
+    },
+    "zh_CN": {
+      "description": "打开全局参数文件失败",
+      "cause": "",
+      "solution": "检查文件位置是否正确并重启"
+    },
+    "jp": {
+      "description": "グローバル変数ファイルを開けません",
+      "cause": "",
+      "solution": "ファイルの場所を確認して再起動してください。"
+    },
+    "es": {
+      "description": "Fallo al abrir archivo de variables globales",
+      "cause": "",
+      "solution": "Verifique ubicación del archivo y reinicie"
+    }
+  },
+  {
+    "id": 8195,
+    "level": 5,
+    "en": {
+      "description": "Failed to open teaching point file",
+      "cause": "",
+      "solution": "Check if the file location is correct and restart"
+    },
+    "zh_CN": {
+      "description": "打开示教点文件失败",
+      "cause": "",
+      "solution": "检查文件位置是否正确并重启"
+    },
+    "jp": {
+      "description": "ティーチングポイントファイルを開けません",
+      "cause": "",
+      "solution": "ファイルの場所を確認して再起動してください。"
+    },
+    "es": {
+      "description": "Fallo al abrir archivo de puntos de enseñanza",
+      "cause": "",
+      "solution": "Verifique ubicación del archivo y reinicie"
+    }
+  },
+  {
+    "id": 8196,
+    "level": 0,
+    "en": {
+      "description": "Failed to start debugger process",
+      "cause": "",
+      "solution": "Rerun"
+    },
+    "zh_CN": {
+      "description": "启动调试进程失败",
+      "cause": "",
+      "solution": "重新运行"
+    },
+    "jp": {
+      "description": "デバッガプロセスの開始に失敗",
+      "cause": "",
+      "solution": "再実行してください。"
+    },
+    "es": {
+      "description": "Fallo al iniciar proceso de depuración",
+      "cause": "",
+      "solution": "Vuelva a ejecutar"
+    }
+  },
+  {
+    "id": 12288,
+    "level": 0,
+    "en": {
+      "description": "Emergency stop detected",
+      "cause": "",
+      "solution": "Power on again"
+    },
+    "zh_CN": {
+      "description": "紧急停止按键按下",
+      "cause": "",
+      "solution": "重新上电"
+    },
+    "jp": {
+      "description": "緊急停止検知（ボタン押下）",
+      "cause": "",
+      "solution": "電源を再投入してください。"
+    },
+    "es": {
+      "description": "Parada de emergencia detectada",
+      "cause": "",
+      "solution": "Encienda de nuevo"
+    }
+  },
+  {
+    "id": 12289,
+    "level": 0,
+    "en": {
+      "description": "External emergency stop detected",
+      "cause": "",
+      "solution": "Power on again"
+    },
+    "zh_CN": {
+      "description": "检测到外部急停",
+      "cause": "",
+      "solution": "重新上电"
+    },
+    "jp": {
+      "description": "外部緊急停止検知",
+      "cause": "",
+      "solution": "電源を再投入してください。"
+    },
+    "es": {
+      "description": "Parada de emergencia externa detectada",
+      "cause": "",
+      "solution": "Encienda de nuevo"
+    }
+  },
+  {
+    "id": 12290,
+    "level": 0,
+    "en": {
+      "description": "The servo power board temperature is too high",
+      "cause": "",
+      "solution": "Turn off the machine and let it cool for a period of time"
+    },
+    "zh_CN": {
+      "description": "伺服功率板温度过高",
+      "cause": "",
+      "solution": "关闭机器后冷却一段时间"
+    },
+    "jp": {
+      "description": "サーボパワーボード温度過昇",
+      "cause": "",
+      "solution": "電源を切り、しばらく冷却してください。"
+    },
+    "es": {
+      "description": "La temperatura de la placa de potencia del servo es demasiado alta",
+      "cause": "",
+      "solution": "Apague la máquina y deje enfriar"
+    }
+  },
+  {
+    "id": 12292,
+    "level": 0,
+    "en": {
+      "description": "Safeguard stop detected",
+      "cause": "",
+      "solution": "After ensuring safety, restore the safeguard device"
+    },
+    "zh_CN": {
+      "description": "检测到安全防护停止",
+      "cause": "",
+      "solution": "确保安全后，恢复安全防护装置"
+    },
+    "jp": {
+      "description": "安全保護停止（Safeguard Stop）検知",
+      "cause": "",
+      "solution": "安全を確認後、保護装置を復帰させてください。"
+    },
+    "es": {
+      "description": "Parada de protección detectada",
+      "cause": "",
+      "solution": "Tras asegurar la zona, restaure el dispositivo de protección"
+    }
+  },
+  {
+    "id": 12293,
+    "level": 0,
+    "en": {
+      "description": "servor offline detected",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "检测到伺服通讯断开",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "サーボオフライン検知",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Servo fuera de línea detectado",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 12294,
+    "level": 5,
+    "en": {
+      "description": "Collision Detection",
+      "cause": "",
+      "solution": "Keep away from the work area and continue to run"
+    },
+    "zh_CN": {
+      "description": "碰撞检测停机",
+      "cause": "",
+      "solution": "离开工作区域，继续运行"
+    },
+    "jp": {
+      "description": "衝突検知",
+      "cause": "",
+      "solution": "作業エリアから離れて、運転を再開してください。"
+    },
+    "es": {
+      "description": "Detección de colisión",
+      "cause": "",
+      "solution": "Manténgase alejado del área de trabajo y continúe"
+    }
+  },
+  {
+    "id": 20480,
+    "level": 5,
+    "en": {
+      "description": "AUX Joint1 exceeds positive limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "扩展轴1正向限位",
+      "cause": "",
+      "solution": "反向点动离开限位"
+    },
+    "jp": {
+      "description": "拡張軸1正方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación AUX 1 excede el límite positivo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 20481,
+    "level": 5,
+    "en": {
+      "description": "AUX Joint1 exceeds negative limit",
+      "cause": "",
+      "solution": "Reverse jog out of limit"
+    },
+    "zh_CN": {
+      "description": "扩展轴1负向限位",
+      "cause": "",
+      "solution": "反向点动离开限位"
+    },
+    "jp": {
+      "description": "拡張軸1負方向リミット超過",
+      "cause": "",
+      "solution": "逆方向のジョグ動作でリミットから脱出してください。"
+    },
+    "es": {
+      "description": "Articulación AUX 1 excede el límite negativo",
+      "cause": "",
+      "solution": "Jog inverso fuera del límite"
+    }
+  },
+  {
+    "id": 20482,
+    "level": 5,
+    "en": {
+      "description": "AUX Joint1 communication failed",
+      "cause": "",
+      "solution": "Check if the communication of AUX joint 1 is normal and then clear the error"
+    },
+    "zh_CN": {
+      "description": "扩展轴1通讯中断",
+      "cause": "",
+      "solution": "检查扩展轴1线路连接是否异常"
+    },
+    "jp": {
+      "description": "拡張軸1通信失敗",
+      "cause": "",
+      "solution": "拡張軸1の通信が正常か確認し、エラーをクリアしてください。"
+    },
+    "es": {
+      "description": "Fallo de comunicación de Articulación AUX 1",
+      "cause": "",
+      "solution": "Verifique comunicación y borre el error"
+    }
+  },
+  {
+    "id": 20483,
+    "level": 5,
+    "en": {
+      "description": "AUX Joint1 position out of working area",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "扩展轴1指令位置限位",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "拡張軸1位置が動作範囲外",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Posición de Articulación AUX 1 fuera del área de trabajo",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 20484,
+    "level": 0,
+    "en": {
+      "description": "AUX Joint1 emergency stop button press",
+      "cause": "",
+      "solution": "release the hardware emergency stop button"
+    },
+    "zh_CN": {
+      "description": "扩展轴急停按钮按下",
+      "cause": "",
+      "solution": "松开硬件急停按钮"
+    },
+    "jp": {
+      "description": "拡張軸1緊急停止ボタン押下",
+      "cause": "",
+      "solution": "ハードウェア緊急停止ボタンを解除してください。"
+    },
+    "es": {
+      "description": "Botón de parada de emergencia de Articulación AUX 1 presionado",
+      "cause": "",
+      "solution": "Libere el botón de parada de emergencia de hardware"
+    }
+  },
+  {
+    "id": 33024,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for CP instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "CP指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "CP命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción CP",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 33025,
+    "level": 5,
+    "en": {
+      "description": "Input parameters of CP instruction out of range",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "CP指令参数超出范围",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "CP命令の入力パラメータが範囲外",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros de entrada de instrucción CP fuera de rango",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 33280,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Arch instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Arch指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Arch命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Arch",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 33281,
+    "level": 5,
+    "en": {
+      "description": "Index parameter of Arch instruction out of range",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Arch指令索引超出范围",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Arch命令のインデックスパラメータが範囲外",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de índice de instrucción Arch fuera de rango",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 33282,
+    "level": 5,
+    "en": {
+      "description": "Index parameter of Arch instruction not configured yet",
+      "cause": "",
+      "solution": "Please set index parameters"
+    },
+    "zh_CN": {
+      "description": "Arch指令索引对应参数尚未设置",
+      "cause": "",
+      "solution": "请设置索引参数"
+    },
+    "jp": {
+      "description": "Arch命令のインデックスパラメータ未設定",
+      "cause": "",
+      "solution": "インデックスパラメータを設定してください。"
+    },
+    "es": {
+      "description": "Parámetro de índice de instrucción Arch no configurado aún",
+      "cause": "",
+      "solution": "Por favor configure los parámetros de índice"
+    }
+  },
+  {
+    "id": 33536,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for LimZ instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "LimZ指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "LimZ命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción LimZ",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 33537,
+    "level": 5,
+    "en": {
+      "description": "Input parameters of LimZ instruction out of range",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "LimZ指令参数超出范围",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "LimZ命令の入力パラメータが範囲外",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros de entrada de instrucción LimZ fuera de rango",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 33792,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Speed instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Speed指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Speed命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Speed",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 33793,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of Speed instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Speed指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Speed命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción Speed fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 34048,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Accel instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Accel指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Accel命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Accel",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 34049,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of Accel instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Accel指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Accel命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción Accel fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 34304,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Jerk instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Jerk指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Jerk命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Jerk",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 34305,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of Jerk instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Jerk指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Jerk命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción Jerk fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 34560,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for SpeedS instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedS指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "SpeedS命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción SpeedS",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 34561,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of SpeedS instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedS指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SpeedS命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción SpeedS fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 34816,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for SpeedR instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedR指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "SpeedR命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción SpeedR",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 34817,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of SpeedR instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedR指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SpeedR命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción SpeedR fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 35072,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for AccelS instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "AccelS指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "AccelS命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción AccelS",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 35073,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of AccelS instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "AccelS指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "AccelS命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción AccelS fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 35328,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for AccelR instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "AccelR指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "AccelR命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción AccelR",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 35329,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of AccelR instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "AccelR指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "AccelR命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción AccelR fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 35584,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for JerkS instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "JerkS指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "JerkS命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción JerkS",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 35585,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of JerkS instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "JerkS指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "JerkS命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción JerkS fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 35840,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for JerkR instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "JerkR指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "JerkR命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción JerkR",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 35841,
+    "level": 5,
+    "en": {
+      "description": "Ratio parameter of JerkR instruction out of range [1, 100]",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "JerkR指令比例参数超出范围[1, 100]",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "JerkR命令の比率パラメータが範囲外 [1, 100]",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de relación de instrucción JerkR fuera de rango [1, 100]",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36096,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Go instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Go指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Go命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Go",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36097,
+    "level": 5,
+    "en": {
+      "description": "No motion point parameter for Go instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Go指令缺少坐标点参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Go命令の動作点パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetro de punto de movimiento para instrucción Go",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36098,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for Go instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Go指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Go命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción Go",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36099,
+    "level": 5,
+    "en": {
+      "description": "Incorrect control parameter for Go instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Go指令控制参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Go命令の制御パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de control incorrecto para instrucción Go",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36352,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Move instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Move指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Move命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Move",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36353,
+    "level": 5,
+    "en": {
+      "description": "No motion point parameter for Move instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Move指令缺少坐标点参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Move命令の動作点パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetro de punto de movimiento para instrucción Move",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36354,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for Move instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Move指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Move命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción Move",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36355,
+    "level": 5,
+    "en": {
+      "description": "Incorrect control parameter for Move instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Move指令控制参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Move命令の制御パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de control incorrecto para instrucción Move",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36608,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Arch3 instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Arch3指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Arch3命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Arch3",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36609,
+    "level": 5,
+    "en": {
+      "description": "No motion point parameter for Arch3 instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Arch3指令缺少坐标点参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Arch3命令の動作点パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetro de punto de movimiento para instrucción Arch3",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36610,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for Arch3 instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Arch3指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Arch3命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción Arch3",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36611,
+    "level": 5,
+    "en": {
+      "description": "Incorrect control parameter for Arch3 instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Arch3指令控制参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Arch3命令の制御パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de control incorrecto para instrucción Arch3",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36864,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Jump instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Jump指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Jump命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Jump",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36865,
+    "level": 5,
+    "en": {
+      "description": "No motion point parameter for Jump instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Jump指令缺少坐标点参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Jump命令の動作点パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetro de punto de movimiento para instrucción Jump",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 36866,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for Jump instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Jump指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Jump命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción Jump",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36867,
+    "level": 5,
+    "en": {
+      "description": "Incorrect control parameter for Jump instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Jump指令控制参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Jump命令の制御パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de control incorrecto para instrucción Jump",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 40960,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for Circle3 instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Circle3指令无输入参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Circle3命令の入力パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción Circle3",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 40961,
+    "level": 5,
+    "en": {
+      "description": "No motion point parameter for Circle3 instruction",
+      "cause": "",
+      "solution": "Please enter parameters"
+    },
+    "zh_CN": {
+      "description": "Circle3指令缺少坐标点参数",
+      "cause": "",
+      "solution": "请输入参数"
+    },
+    "jp": {
+      "description": "Circle3命令の動作点パラメータなし",
+      "cause": "",
+      "solution": "パラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetro de punto de movimiento para instrucción Circle3",
+      "cause": "",
+      "solution": "Por favor introduzca parámetros"
+    }
+  },
+  {
+    "id": 40962,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for Circle3 instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Circle3指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Circle3命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción Circle3",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 40963,
+    "level": 5,
+    "en": {
+      "description": "Incorrect control parameter for Circle3 instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Circle3指令控制参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Circle3命令の制御パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetro de control incorrecto para instrucción Circle3",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45056,
+    "level": 5,
+    "en": {
+      "description": "Circle3 Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Circle3 Option 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Circle3オプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Circle3",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45057,
+    "level": 5,
+    "en": {
+      "description": "Jump  Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Jump  Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Jumpオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Jump",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45058,
+    "level": 5,
+    "en": {
+      "description": "Arch Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Arch Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Archオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Arch",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45059,
+    "level": 5,
+    "en": {
+      "description": "Arch3 Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Arch3 Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Arch3オプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Arch3",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45060,
+    "level": 5,
+    "en": {
+      "description": "Jerk Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Jerk Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Jerkオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Jerk",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45061,
+    "level": 5,
+    "en": {
+      "description": "JerkR Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "JerkR Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "JerkRオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción JerkR",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45062,
+    "level": 5,
+    "en": {
+      "description": "JerkS Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "JerkS Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "JerkSオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción JerkS",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45063,
+    "level": 5,
+    "en": {
+      "description": "Accel Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Accel Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Accelオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Accel",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45064,
+    "level": 5,
+    "en": {
+      "description": "AccelR Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "AccelR Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "AccelRオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción AccelR",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45065,
+    "level": 5,
+    "en": {
+      "description": "AccelS Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "AccelS Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "AccelSオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción AccelS",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45066,
+    "level": 5,
+    "en": {
+      "description": "SpeedFactor Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedFactor Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SpeedFactorオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción SpeedFactor",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45067,
+    "level": 5,
+    "en": {
+      "description": "Speed Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Speed Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Speedオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Speed",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45068,
+    "level": 5,
+    "en": {
+      "description": "SpeedR Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedR Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SpeedRオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción SpeedR",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45069,
+    "level": 5,
+    "en": {
+      "description": "Limz Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Limz Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Limzオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Limz",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45070,
+    "level": 5,
+    "en": {
+      "description": "CP Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "CP Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "CPオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción CP",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45071,
+    "level": 5,
+    "en": {
+      "description": "DO Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "DO Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "DOオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción DO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45072,
+    "level": 5,
+    "en": {
+      "description": "Go Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Go Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Goオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Go",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45073,
+    "level": 5,
+    "en": {
+      "description": "Move Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Move Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Moveオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Move",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45074,
+    "level": 5,
+    "en": {
+      "description": "MoveJ Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJ Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción MoveJ",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45075,
+    "level": 5,
+    "en": {
+      "description": "Ecp Option  Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Ecp Option   参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "Ecpオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción Ecp",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45076,
+    "level": 5,
+    "en": {
+      "description": "EcpSet Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "EcpSet Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "EcpSetオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción EcpSet",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45077,
+    "level": 5,
+    "en": {
+      "description": "SetExicitMode Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "SetExicitMode Option  参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SetExicitModeオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción SetExicitMode",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 106,
+    "level": 5,
+    "en": {
+      "description": "Conveyor tracking stop failed Error",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "传送带跟踪停止失败",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "コンベアトラッキング停止失敗",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Fallo al detener el seguimiento de cinta transportadora",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 107,
+    "level": 5,
+    "en": {
+      "description": "Conveyor tracking synchronization failed Error",
+      "cause": "",
+      "solution": "Internal error, restart or contact manufacturer"
+    },
+    "zh_CN": {
+      "description": "传送带跟踪同步失败",
+      "cause": "",
+      "solution": "内部错误，重启或联系厂商"
+    },
+    "jp": {
+      "description": "コンベアトラッキング同期失敗",
+      "cause": "",
+      "solution": "内部エラー。再起動するかメーカーに連絡してください。"
+    },
+    "es": {
+      "description": "Fallo de sincronización de seguimiento de cinta transportadora",
+      "cause": "",
+      "solution": "Error interno, reinicie o contacte al fabricante"
+    }
+  },
+  {
+    "id": 32768,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for speedFactor instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedFactor指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SpeedFactor命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción speedFactor",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 32769,
+    "level": 5,
+    "en": {
+      "description": "Input parameters of speedFactor instruction out of range",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "SpeedFactor指令参数超出范围",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SpeedFactor命令の入力パラメータが範囲外",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros de entrada de instrucción speedFactor fuera de rango",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 32770,
+    "level": 5,
+    "en": {
+      "description": "DO input parameters Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "DO 输入参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "DO入力パラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetros de entrada DO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 32771,
+    "level": 5,
+    "en": {
+      "description": "DI input parameters Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "DI 输入参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "DI入力パラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetros de entrada DI",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 32776,
+    "level": 5,
+    "en": {
+      "description": "DOGroup params number err",
+      "cause": "",
+      "solution": "params is too much"
+    },
+    "zh_CN": {
+      "description": "DOGroup 参数数量错误",
+      "cause": "",
+      "solution": "点位过多，最好不要一次输入超过100个点"
+    },
+    "jp": {
+      "description": "DOGroupパラメータ数エラー",
+      "cause": "",
+      "solution": "ポイント数が多すぎます。一度に100点を超えないようにしてください。"
+    },
+    "es": {
+      "description": "Error en número de parámetros DOGroup",
+      "cause": "",
+      "solution": "Demasiados parámetros, no exceda los 100 puntos a la vez"
+    }
+  },
+  {
+    "id": 32777,
+    "level": 5,
+    "en": {
+      "description": "DOGroup have some params's index out of range",
+      "cause": "",
+      "solution": "input correct params"
+    },
+    "zh_CN": {
+      "description": "DOGroup 参数中存在的点位索引 超出边界",
+      "cause": "",
+      "solution": "请核对点位范围"
+    },
+    "jp": {
+      "description": "DOGroupパラメータのインデックス範囲外",
+      "cause": "",
+      "solution": "ポイントの範囲を確認し、正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Índice de parámetros DOGroup fuera de rango",
+      "cause": "",
+      "solution": "Verifique el rango de puntos e introduzca parámetros correctos"
+    }
+  },
+  {
+    "id": 32778,
+    "level": 5,
+    "en": {
+      "description": "DOGroup have some params's index type error",
+      "cause": "",
+      "solution": "input correct params"
+    },
+    "zh_CN": {
+      "description": "DOGroup 参数中存在的点位索引的类型错误",
+      "cause": "",
+      "solution": "只能输入数字"
+    },
+    "jp": {
+      "description": "DOGroupパラメータのインデックス型エラー",
+      "cause": "",
+      "solution": "数値のみを入力してください。"
+    },
+    "es": {
+      "description": "Error de tipo de índice de parámetros DOGroup",
+      "cause": "",
+      "solution": "Solo se permiten números"
+    }
+  },
+  {
+    "id": 32779,
+    "level": 5,
+    "en": {
+      "description": "DOGroup have some params's value type error",
+      "cause": "",
+      "solution": "input correct params,number type and boolean is needed eg.(0/1) || (true/false) || (ON/OFF)"
+    },
+    "zh_CN": {
+      "description": "DOGroup 参数中存在的点位输出值的类型错误",
+      "cause": "",
+      "solution": "请输入数字(0/1)或bool(true/false)或内置的 ON/OFF"
+    },
+    "jp": {
+      "description": "DOGroupパラメータの値型エラー",
+      "cause": "",
+      "solution": "数値(0/1)、ブール値(true/false)、または(ON/OFF)を入力してください。"
+    },
+    "es": {
+      "description": "Error de tipo de valor de parámetros DOGroup",
+      "cause": "",
+      "solution": "Introduzca número (0/1), booleano (true/false) o (ON/OFF)"
+    }
+  },
+  {
+    "id": 32780,
+    "level": 5,
+    "en": {
+      "description": "DOGroup have some params's isqueue type error",
+      "cause": "",
+      "solution": "eg.(0/1) || (true/false) || (ON/OFF) . true means queue command(default),false:Immediate command"
+    },
+    "zh_CN": {
+      "description": "DOGroup 参数中存在的可选参数 指令类型的类型错误",
+      "cause": "",
+      "solution": "请输入数字(0/1)或bool(true/false)或内置的 ON/OFF 真 : 队列指令(默认) 假: 立即指令"
+    },
+    "jp": {
+      "description": "DOGroupパラメータのキュータイプ型エラー",
+      "cause": "",
+      "solution": "数値(0/1)、ブール値(true/false)、または(ON/OFF)を入力してください。True:キュー命令(デフォルト)、False:即時命令"
+    },
+    "es": {
+      "description": "Error de tipo isqueue de parámetros DOGroup",
+      "cause": "",
+      "solution": "Introduzca número (0/1), booleano (true/false) o (ON/OFF). True: comando en cola (predeterminado), False: comando inmediato"
+    }
+  },
+  {
+    "id": 32781,
+    "level": 5,
+    "en": {
+      "description": "DOGroup err internal ",
+      "cause": "",
+      "solution": "internal error has happend,try again."
+    },
+    "zh_CN": {
+      "description": "DOGroup 发生内部错误",
+      "cause": "",
+      "solution": "再次尝试，如果一直存在错误，请联系技术支持"
+    },
+    "jp": {
+      "description": "DOGroup内部エラー",
+      "cause": "",
+      "solution": "再試行してください。エラーが続く場合は技術サポートに連絡してください。"
+    },
+    "es": {
+      "description": "Error interno DOGroup",
+      "cause": "",
+      "solution": "Inténtelo de nuevo. Si el error persiste, contacte a soporte técnico"
+    }
+  },
+  {
+    "id": 36100,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for movej instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJ指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJ命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción movej",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36101,
+    "level": 5,
+    "en": {
+      "description": "No motion point parameter for  movej instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJ指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJ命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetro de punto de movimiento para instrucción movej",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36102,
+    "level": 5,
+    "en": {
+      "description": "No motion point parameter for  movej instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJ指令缺少坐标点参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJ命令の動作点パラメータ欠落",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Falta parámetro de punto de movimiento para instrucción movej",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36103,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for  RP instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "RP 指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "RP命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción RP",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36104,
+    "level": 5,
+    "en": {
+      "description": "Incorrect offset for  RP instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "RP 偏移值参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "RP命令のオフセット値不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Desplazamiento incorrecto para instrucción RP",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36105,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for  RJ instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "RJ 指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "RJ命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción RJ",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36106,
+    "level": 5,
+    "en": {
+      "description": "Incorrect offset for  RJ instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "RJ 偏移值参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "RJ命令のオフセット値不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Desplazamiento incorrecto para instrucción RJ",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36107,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for GoR instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "GoR 指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "GoR命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción GoR",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36108,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for  GoR instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "GoR 指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "GoR命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción GoR",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36109,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for MoveJR instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJR 指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJR命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción MoveJR",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36110,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for  MoveJR instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJR 指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJR命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción MoveJR",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36121,
+    "level": 5,
+    "en": {
+      "description": "RP Inverse kinematics error with no solution",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "RP指令给定点位逆解算无解",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "RP命令の逆運動学解なし",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Error de cinemática inversa RP sin solución",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 36122,
+    "level": 5,
+    "en": {
+      "description": "RP Inverse kinematics error with result out of working area",
+      "cause": "",
+      "solution": "Reselect movement points"
+    },
+    "zh_CN": {
+      "description": "RP指令给定点位逆解算超限位",
+      "cause": "",
+      "solution": "重新选取运动点位"
+    },
+    "jp": {
+      "description": "RP命令の逆運動学結果が動作範囲外（リミット）",
+      "cause": "",
+      "solution": "動作ポイントを再選択してください。"
+    },
+    "es": {
+      "description": "Cinemática inversa RP con resultado fuera del área de trabajo",
+      "cause": "",
+      "solution": "Vuelva a seleccionar los puntos de movimiento"
+    }
+  },
+  {
+    "id": 45079,
+    "level": 5,
+    "en": {
+      "description": "loadSwitch Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "loadSwitch Option参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "loadSwitchオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción loadSwitch",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45080,
+    "level": 5,
+    "en": {
+      "description": "loadSet Options Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "loadSet Options参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "loadSetオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opciones loadSet",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45081,
+    "level": 5,
+    "en": {
+      "description": "CPParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option CP 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "CPオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción CP",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45082,
+    "level": 5,
+    "en": {
+      "description": "TOOLParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option TOOL 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "TOOLオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción TOOL",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45083,
+    "level": 5,
+    "en": {
+      "description": "USERParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option USERParam 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "USERParamオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción USER",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45084,
+    "level": 5,
+    "en": {
+      "description": "SPEEDParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option SPEED 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SPEEDオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción SPEED",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45085,
+    "level": 5,
+    "en": {
+      "description": "SPEEDSParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option SPEEDS 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SPEEDSオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción SPEEDS",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45086,
+    "level": 5,
+    "en": {
+      "description": "ACCELParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option ACCEL 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "ACCELオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción ACCEL",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45087,
+    "level": 5,
+    "en": {
+      "description": "ACCELSParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option ACCELS 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "ACCELSオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción ACCELS",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45088,
+    "level": 5,
+    "en": {
+      "description": "ARCHParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option ARCH 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "ARCHオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción ARCH",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45089,
+    "level": 5,
+    "en": {
+      "description": "STARTParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option START 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "STARTオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción START",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45090,
+    "level": 5,
+    "en": {
+      "description": "ZLIMITParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option ZLIMIT 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "ZLIMITオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción ZLIMIT",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45091,
+    "level": 5,
+    "en": {
+      "description": "ENDParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option END 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "ENDオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción END",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45092,
+    "level": 5,
+    "en": {
+      "description": "SYNCaramErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option SYNC 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "SYNCオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción SYNC",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45093,
+    "level": 5,
+    "en": {
+      "description": "ARMParamErrorOption",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "Option ARM 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "ARMオプションパラメータエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de parámetro de opción ARM",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45312,
+    "level": 5,
+    "en": {
+      "description": "loadSwitch Option Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "loadSwitch Option参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "loadSwitchオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opción loadSwitch",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 45313,
+    "level": 5,
+    "en": {
+      "description": "loadSet Options Error",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "loadSet Options参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "loadSetオプションエラー",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Error de opciones loadSet",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 49152,
+    "level": 5,
+    "en": {
+      "description": "Enable remote control when enabled",
+      "cause": "",
+      "solution": "Next enable and then switch"
+    },
+    "zh_CN": {
+      "description": "使能状态下，启动远程控制",
+      "cause": "",
+      "solution": "下使能后再切换"
+    },
+    "jp": {
+      "description": "有効化（Enable）状態でリモート制御を起動",
+      "cause": "",
+      "solution": "無効化（Disable）してから切り替えてください。"
+    },
+    "es": {
+      "description": "Habilitar control remoto cuando ya está habilitado",
+      "cause": "",
+      "solution": "Deshabilite y luego cambie"
+    }
+  },
+  {
+    "id": 36111,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for GoIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "GoIO 指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "GoIO命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción GoIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36112,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for GoIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "GoIO 指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "GoIO命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción GoIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36113,
+    "level": 5,
+    "en": {
+      "description": "Incorrect parameters for GoIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "GoIO IO 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "GoIO命令のIOパラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros incorrectos para instrucción GoIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36114,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for MoveIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveIO 指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveIO命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción MoveIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36115,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for MoveIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveIO 指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveIO命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción MoveIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36116,
+    "level": 5,
+    "en": {
+      "description": "Incorrect parameters for MoveIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveIO IO 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveIO命令のIOパラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros incorrectos para instrucción MoveIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36117,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for MoveJIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJIO 指令无输入参数",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJIO命令の入力パラメータなし",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Sin parámetros de entrada para instrucción MoveJIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36118,
+    "level": 5,
+    "en": {
+      "description": "Incorrect motion point for MoveJIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJIO 指令坐标点参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJIO命令の動作点パラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Punto de movimiento incorrecto para instrucción MoveJIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  },
+  {
+    "id": 36119,
+    "level": 5,
+    "en": {
+      "description": "No input parameters for MoveJIO instruction",
+      "cause": "",
+      "solution": "Enter the correct parameters"
+    },
+    "zh_CN": {
+      "description": "MoveJIO IO 参数错误",
+      "cause": "",
+      "solution": "输入正确参数"
+    },
+    "jp": {
+      "description": "MoveJIO命令のIOパラメータ不正",
+      "cause": "",
+      "solution": "正しいパラメータを入力してください。"
+    },
+    "es": {
+      "description": "Parámetros incorrectos para instrucción MoveJIO",
+      "cause": "",
+      "solution": "Introduzca los parámetros correctos"
+    }
+  }
+
+
+]
